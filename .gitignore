@@ -1,12 +1,13 @@
-# Byte-compiled / cache
+# Python Cache
 __pycache__/
 *.py[cod]
-*.pyo
 
-# Virtual environments
+# Virtual Envs
 .venv/
 venv/
 
-# Misc
-*.log
+# Environment / Secrets
 .env
+
+# Sonstiges
+*.log
